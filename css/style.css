@@ -8,3 +8,9 @@ body{
 main{
     flex-grow: 1;
 }
+
+.img-car{
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+}
