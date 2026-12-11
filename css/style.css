@@ -15,24 +15,100 @@ main{
     object-fit: cover;
 }
 
-.contenedor{
+h1{
     display: flex;
     justify-content: center;
-    align-items: center;
-    padding-top: 150px;
-    padding-bottom: 150px;
-
+    padding: 30px;
 }
 
-.dado{
-    position: relative;
-    width: 200px;
-    height: 200px;
-    transform-style: preserve-3d;
-    transform: rotateY(185deg) rotateX(150deg) rotateZ(315deg);
-    animation: rotate 5s linear infinite;
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 150px;
+  padding-bottom: 150px;
+}
 
-    .lado-1{
-        
-    }
+.dado {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  transform-style: preserve-3d;
+  transform: rotateY(185deg) rotateX(150deg) rotateZ(315deg);
+  animation: rotar 5s linear infinite;
+}
+
+.lado {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: blue;
+  border: 2px solid black;
+  opacity: 0.9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lado::before {
+  content: "";
+  width: 20%;
+  height: 20%;
+  background: black;
+  border-radius: 50%;
+}
+
+.uno {
+  transform: translateZ(100px);
+}
+
+.dos {
+  transform: translateX(-100px) rotateY(-90deg);
+}
+.dos::before {
+  background: transparent;
+  box-shadow: -50px -50px 0px black, 50px 50px 0px black;
+}
+
+.tres {
+  transform: translateY(100px) rotateX(90deg);
+}
+.tres::before {
+  box-shadow: -50px -50px 0px black, 50px 50px 0px black;
+}
+
+.cuatro {
+  transform: translateY(-100px) rotateX(90deg);
+}
+.cuatro::before {
+  background: transparent;
+  box-shadow: -50px -50px 0px black, 50px 50px 0px black,
+              -50px 50px 0px black, 50px -50px 0px black;
+}
+
+.cinco {
+  transform: translateX(100px) rotateY(90deg);
+}
+.cinco::before {
+  box-shadow: -50px -50px 0px black, 50px 50px 0px black,
+              -50px 50px 0px black, 50px -50px 0px black;
+}
+
+.seis {
+  transform: translateZ(-100px);
+}
+.seis::before {
+  background: transparent;
+  box-shadow: -50px -50px 0px black, 50px 50px 0px black,
+              -50px 50px 0px black, 50px -50px 0px black,
+              -50px 0px 0px black, 50px 0px 0px black;
+}
+
+@keyframes rotar {
+  from {
+    transform: rotateY(0deg) rotateX(30deg) rotateZ(30deg);
+  }
+  to {
+    transform: rotateY(360deg) rotateX(390deg) rotateZ(30deg);
+  }
 }
