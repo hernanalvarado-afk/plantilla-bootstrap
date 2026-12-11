@@ -14,3 +14,25 @@ main{
     width: 100%;
     object-fit: cover;
 }
+
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    padding-bottom: 150px;
+
+}
+
+.dado{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    transform-style: preserve-3d;
+    transform: rotateY(185deg) rotateX(150deg) rotateZ(315deg);
+    animation: rotate 5s linear infinite;
+
+    .lado-1{
+        
+    }
+}
