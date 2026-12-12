@@ -21,6 +21,15 @@ h1{
     padding: 30px;
 }
 
+.practica-dados{
+  background: 
+    radial-gradient(circle at 42% 55%, rgba(0, 110, 255, 0.35) 0%, transparent 45%),
+    radial-gradient(circle at 60% 48%, rgba(120, 60, 220, 0.28) 0%, transparent 50%),
+    #0e1015;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
 .contenedor {
   display: flex;
   justify-content: center;
